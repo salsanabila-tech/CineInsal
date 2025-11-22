@@ -1,0 +1,221 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": ["Action", "Sci-Fi"],
+    "thumbnail": "img/Inception.jpg",
+    "banner": "img/Inception_banner.jpg",
+    "rating": 8.8,
+    "description": "A skilled thief enters people's dreams to steal secrets but becomes trapped in a mission within layers of dreams.",
+    "trailer": "https://www.youtube.com/embed/YoHD9XEInc0"
+  },
+
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "genre": ["Sci-Fi", "Adventure"],
+    "thumbnail": "img/Interstellar.jpg",
+    "banner": "img/interstellar_banner.jpg",
+    "rating": 8.6,
+    "description": "A group of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "trailer": "https://www.youtube.com/embed/zSWdZVtXT7E"
+  },
+
+  {
+    "id": 3,
+    "title": "Avatar",
+    "genre": ["Fantasy", "Adventure"],
+    "thumbnail": "img/Avatar.jpg",
+    "banner": "img/avatar_banner.jpg",
+    "rating": 7.9,
+    "description": "On the alien world of Pandora, a former Marine becomes torn between following orders and protecting the world he feels is his home.",
+    "trailer": "https://www.youtube.com/embed/5PSNL1qE6VY"
+  },
+
+  {
+    "id": 4,
+    "title": "Avengers: Endgame",
+    "genre": ["Action", "Sci-Fi"],
+    "thumbnail": "img/endgame.jpg",
+    "banner": "img/endgame_banner.jpg",
+    "rating": 8.4,
+    "description": "The Avengers assemble once more in order to undo Thanos' actions and restore order to the universe.",
+    "trailer": "https://www.youtube.com/embed/TcMBFSGVi1c"
+  },
+
+  {
+    "id": 5,
+    "title": "The Dark Knight",
+    "genre": ["Action", "Crime"],
+    "thumbnail": "img/darkknight.jpg",
+    "banner": "img/darkknight_banner.jpg",
+    "rating": 9.0,
+    "description": "Batman faces his greatest psychological and physical tests when he faces the Joker, a criminal mastermind.",
+    "trailer": "https://www.youtube.com/embed/EXeTwQWrcwY"
+  },
+
+  {
+    "id": 6,
+    "title": "Spider-Man: No Way Home",
+    "genre": ["Action", "Superhero"],
+    "thumbnail": "img/nowayhome.jpg",
+    "banner": "img/nowayhome_banner.jpg",
+    "rating": 8.3,
+    "description": "Peter Parker seeks help from Doctor Strange when his identity is revealed, leading to multiverse chaos.",
+    "trailer": "https://www.youtube.com/embed/JfVOs4VSpmA"
+  },
+
+  {
+    "id": 7,
+    "title": "The Lion King",
+    "genre": ["Animation", "Drama"],
+    "thumbnail": "img/lionking.jpg",
+    "banner": "img/lionking_banner.jpg",
+    "rating": 8.5,
+    "description": "Simba must reclaim his place as king after the tragic death of his father Mufasa.",
+    "trailer": "https://www.youtube.com/embed/7TavVZMewpY"
+  },
+
+  {
+    "id": 8,
+    "title": "Frozen",
+    "genre": ["Animation", "Family"],
+    "thumbnail": "img/frozen.jpg",
+    "banner": "img/frozen_banner.jpg",
+    "rating": 7.5,
+    "description": "Elsa and Anna discover the power of sisterhood while overcoming magical dangers.",
+    "trailer": "https://www.youtube.com/embed/TbQm5doF_Uc"
+  },
+
+  {
+    "id": 9,
+    "title": "La La Land",
+    "genre": ["Romance", "Drama"],
+    "thumbnail": "img/lalaland.jpg",
+    "banner": "img/lalaland_banner.jpg",
+    "rating": 8.0,
+    "description": "A jazz musician and an aspiring actress pursue their dreams while falling in love.",
+    "trailer": "https://www.youtube.com/embed/0pdqf4P9MB8"
+  },
+
+  {
+    "id": 10,
+    "title": "The Conjuring",
+    "genre": ["Horror", "Mystery"],
+    "thumbnail": "img/conjuring.jpg",
+    "banner": "img/conjuring_banner.jpg",
+    "rating": 7.5,
+    "description": "Paranormal investigators Ed and Lorraine Warren help a family terrorized by a dark entity.",
+    "trailer": "https://www.youtube.com/embed/k10ETZ41q5o"
+  },
+
+  {
+    "id": 11,
+    "title": "Insidious",
+    "genre": ["Horror", "Thriller"],
+    "thumbnail": "img/insidious.jpg",
+    "banner": "img/insidious_banner.jpg",
+    "rating": 6.8,
+    "description": "A family looks to prevent evil spirits from trapping their comatose child in a realm called The Further.",
+    "trailer": "https://www.youtube.com/embed/zuZnRUcoWos"
+  },
+
+  {
+    "id": 12,
+    "title": "John Wick",
+    "genre": ["Action", "Thriller"],
+    "thumbnail": "img/johnwick.jpg",
+    "banner": "img/johnwick_banner.jpg",
+    "rating": 7.4,
+    "description": "A retired hitman returns to the criminal world to seek revenge for the death of his beloved dog.",
+    "trailer": "https://www.youtube.com/embed/2AUmvWm5ZDQ"
+  },
+
+  {
+    "id": 13,
+    "title": "Fast & Furious 7",
+    "genre": ["Action", "Crime"],
+    "thumbnail": "img/fast7.jpg",
+    "banner": "img/fast7_banner.jpg",
+    "rating": 7.1,
+    "description": "Dominic Toretto and his crew face a new enemy seeking revenge after their last mission.",
+    "trailer": "https://www.youtube.com/embed/Skpu5HaVkOc"
+  },
+
+  {
+    "id": 14,
+    "title": "Harry Potter and the Deathly Hallows",
+    "genre": ["Fantasy", "Adventure"],
+    "thumbnail": "img/hp7.jpg",
+    "banner": "img/hp7_banner.jpg",
+    "rating": 8.1,
+    "description": "Harry, Ron, and Hermione hunt Voldemort’s Horcruxes to finally defeat him.",
+    "trailer": "https://www.youtube.com/embed/MxqsmsA8y5k"
+  },
+
+  {
+    "id": 15,
+    "title": "The Hunger Games",
+    "genre": ["Sci-Fi", "Adventure"],
+    "thumbnail": "img/hungergames.jpg",
+    "banner": "img/hungergames_banner.jpg",
+    "rating": 7.2,
+    "description": "Katniss Everdeen becomes a symbol of rebellion in a dystopian future.",
+    "trailer": "https://www.youtube.com/embed/mfmrPu43DF8"
+  },
+
+  {
+    "id": 16,
+    "title": "The Maze Runner",
+    "genre": ["Sci-Fi", "Thriller"],
+    "thumbnail": "img/mazerunner.jpg",
+    "banner": "img/mazerunner_banner.jpg",
+    "rating": 6.8,
+    "description": "Teenagers trapped in a giant maze must find a way to escape the deadly labyrinth.",
+    "trailer": "https://www.youtube.com/embed/AwwbhhjQ9Xk"
+  },
+
+  {
+    "id": 17,
+    "title": "Joker",
+    "genre": ["Crime", "Drama"],
+    "thumbnail": "img/joker.jpg",
+    "banner": "img/joker_banner.jpg",
+    "rating": 8.4,
+    "description": "Arthur Fleck transforms into Joker, a chaotic villain born from societal neglect.",
+    "trailer": "https://www.youtube.com/embed/zAGVQLHvwOY"
+  },
+
+  {
+    "id": 18,
+    "title": "The Pursuit of Happyness",
+    "genre": ["Drama", "Biography"],
+    "thumbnail": "img/happyness.jpg",
+    "banner": "img/happyness_banner.jpg",
+    "rating": 8.0,
+    "description": "A struggling father fights homelessness while raising his young son.",
+    "trailer": "https://www.youtube.com/embed/DMOBlEcRuw8"
+  },
+
+  {
+    "id": 19,
+    "title": "Titanic",
+    "genre": ["Romance", "Drama"],
+    "thumbnail": "img/titanic.jpg",
+    "banner": "img/titanic_banner.jpg",
+    "rating": 7.9,
+    "description": "A tragic love story unfolds aboard the doomed RMS Titanic.",
+    "trailer": "https://www.youtube.com/embed/kVrqfYjkTdQ"
+  },
+
+  {
+    "id": 20,
+    "title": "The Matrix",
+    "genre": ["Sci-Fi", "Action"],
+    "thumbnail": "img/matrix.jpg",
+    "banner": "img/matrix_banner.jpg",
+    "rating": 8.7,
+    "description": "A hacker discovers the shocking truth about reality and joins the fight against machines.",
+    "trailer": "https://www.youtube.com/embed/vKQi3bBA1y8"
+  }
+]

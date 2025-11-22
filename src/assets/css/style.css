@@ -1,0 +1,706 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #111;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  user-select: none;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+main,
+.page-root {
+  padding-top: 80px;
+}
+
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.navbar .logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #e50914;
+}
+
+.navbar nav a {
+  margin-left: 24px;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.navbar nav a:hover {
+  color: #e50914;
+}
+
+.hero {
+  width: 100%;
+  height: 55vh;
+  min-height: 300px;
+  background-size: cover;
+  background-position: center 25%;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 50px;
+  transition: background 0.4s ease;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.1));
+}
+
+.hero-content {
+  z-index: 2;
+  max-width: 600px;
+  transform: translateY(10px);
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 14px;
+  opacity: 0.9;
+}
+
+.hero-content .btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #e50914;
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.hero-content .btn:hover {
+  background: #b00710;
+}
+
+.movies-section {
+  padding: 22px 32px;
+  margin-top: 10px;
+}
+
+.movies-section h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.movie-slider {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.movie-slider::-webkit-scrollbar {
+  height: 6px;
+}
+
+.movie-slider::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 20px;
+}
+
+.movie-card {
+  min-width: 160px;
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  flex-shrink: 0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.movie-card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7);
+}
+
+.movie-grid {
+  display: grid;
+  padding: 22px 32px;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 18px;
+}
+
+.movie-card-grid {
+  width: 100%;
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.movie-card-grid:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.7);
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* --------------------------
+   DETAIL PAGE
+---------------------------*/
+
+.detail-banner {
+  width: 100%;
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+.detail-info {
+  color: #fff;
+}
+
+.detail-buttons button {
+  padding: 10px 18px;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-play {
+  background: #e50914;
+  color: #fff;
+}
+
+.btn-add {
+  background: #222;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* -------------------------
+   POLISHED ADDITIONS (NEW)
+--------------------------*/
+
+/* Row scroll snap */
+.row-grid {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+.row-grid::-webkit-scrollbar {
+  height: 8px;
+}
+.row-grid::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+}
+
+/* Landscape row cards */
+.land-card {
+  position: relative;
+  min-width: 250px;
+  max-width: 260px;
+  flex: 0 0 250px;
+  scroll-snap-align: start;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.22s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  background: #111;
+}
+.land-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+  z-index: 6;
+}
+
+.land-thumb {
+  width: 100%;
+  height: 140px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Hover overlay */
+.land-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 20%, rgba(0, 0, 0, 0.25) 50%, rgba(0, 0, 0, 0) 100%);
+  color: #fff;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.18s ease, transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 12px;
+  gap: 10px;
+  pointer-events: none;
+}
+.land-card:hover .land-overlay {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Buttons in overlay */
+.overlay-actions {
+  display: flex;
+  gap: 8px;
+}
+.play-small,
+.add-small {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+}
+.play-small {
+  background: rgba(255, 255, 255, 0.9);
+  color: #000;
+}
+.add-small {
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Meta in overlay */
+.overlay-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.land-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+.land-sub {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Navbar scrolled effect upgrade */
+.navbar.scrolled {
+  background: rgba(0, 0, 0, 0.92);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+  transition: background 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* Hover preview panel */
+.hover-preview {
+  position: absolute;
+  transform-origin: top left;
+  z-index: 9999;
+  top: -220px; /* will be adjusted via JS */
+  pointer-events: auto;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+.hover-inner {
+  width: 100%;
+  background: linear-gradient(180deg, rgba(20, 20, 20, 0.95), rgba(8, 8, 8, 0.95));
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  display: flex;
+  gap: 12px;
+}
+.hover-media {
+  flex: 0 0 40%;
+  min-width: 160px;
+  max-height: 180px;
+  background: #000;
+}
+.hover-media iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: none;
+}
+.hover-thumb {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.hover-body {
+  padding: 12px 14px;
+  flex: 1;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+.hover-title {
+  font-weight: 800;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.hover-sub {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+.hover-desc {
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.9;
+  margin-bottom: 10px;
+  max-height: 108px;
+  overflow: hidden;
+}
+.hover-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+.hover-preview .btn-play {
+  background: #e50914;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+.hover-preview .btn-add {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Portal preview styles */
+.portal-preview {
+  z-index: 99999;
+  pointer-events: auto;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+  opacity: 1;
+}
+.portal-preview .hover-inner {
+  display: flex;
+  gap: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75);
+  background: linear-gradient(180deg, rgba(20, 20, 20, 0.98), rgba(8, 8, 8, 0.98));
+}
+.portal-preview .hover-media {
+  flex: 0 0 40%;
+  min-width: 160px;
+  max-height: 220px;
+  background: #000;
+}
+.portal-preview .hover-media iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: none;
+}
+.portal-preview .hover-thumb {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+.portal-preview .hover-body {
+  padding: 12px 14px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  max-height: 220px;
+}
+.portal-preview .hover-title {
+  font-weight: 800;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.portal-preview .hover-sub {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}
+.portal-preview .hover-desc {
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.95;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+.portal-preview .hover-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+.portal-preview .btn-play {
+  background: #e50914;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+.portal-preview .btn-add {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Home enhancements: filter bar + hero autoplay + recommended tweak */
+
+/* Filter bar */
+.filter-bar select {
+  background: rgba(255, 255, 255, 0.02);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Hero trailer (autoplay background) */
+.hero-trailer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-trailer-iframe {
+  width: 100%;
+  height: 100%;
+  opacity: 0.9;
+  filter: brightness(0.45);
+}
+.hero-content {
+  z-index: 2;
+}
+
+/* Portal-based: center & cover the hero autoplay iframe */
+.hero-trailer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-trailer-iframe {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  /* make sure iframe always covers the container */
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  opacity: 0.9;
+  filter: brightness(0.45);
+  border: none;
+}
+/* Fallback: hide iframe on very narrow screens to avoid layout issues */
+@media (max-width: 600px) {
+  .hero-trailer {
+    display: none !important;
+  }
+}
+
+/* Recommended section highlight */
+.movies-section.recommended {
+  padding-top: 6px;
+}
+
+.hover-media iframe.hover-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+
+.navbar {
+  backdrop-filter: blur(14px);
+  background: rgba(20, 20, 20, 0.45);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+.navbar a {
+  transition: 0.2s;
+}
+.navbar a:hover {
+  color: #ff2a2a;
+  text-shadow: 0 0 10px rgba(255, 20, 20, 0.6);
+}
+
+.genre-filter select {
+  background: #1b1b1b;
+  border-radius: 14px;
+  border: none;
+  padding: 8px 14px;
+  box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.6), -5px -5px 12px rgba(60, 60, 60, 0.2);
+  transition: 0.2s;
+}
+.genre-filter select:hover {
+  box-shadow: inset 5px 5px 12px rgba(0, 0, 0, 0.6), inset -5px -5px 12px rgba(60, 60, 60, 0.2);
+  transform: scale(1.03);
+}
+
+.hover-inner {
+  background: rgba(30, 30, 30, 0.55);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  animation: fadeIn 0.18s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn,
+.btn-play,
+.btn-add {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: 0.25s ease;
+}
+.btn:hover,
+.btn-play:hover,
+.btn-add:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.movie-card {
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.movie-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+/* MOBILE: ≤ 600px */
+@media (max-width: 600px) {
+  /* Navbar ke tengah */
+  .navbar {
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .navbar .links {
+    display: none; /* bisa ditambah hamburger nanti */
+  }
+
+  /* Hero title lebih kecil */
+  .hero-content h1 {
+    font-size: 28px;
+  }
+  .hero-content p {
+    font-size: 14px;
+    width: 90%;
+  }
+
+  /* Hover preview dimatikan untuk HP (seperti Netflix) */
+  .hover-preview-portal,
+  .hover-inner {
+    display: none !important;
+  }
+
+  /* Movie card dibuat grid rapi */
+  .movie-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .movie-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Filter */
+  .genre-filter select {
+    width: 100%;
+  }
+}
+
+/* TABLET: ≤ 768px */
+@media (max-width: 768px) {
+  .movie-row {
+    gap: 14px;
+  }
+}
